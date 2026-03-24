@@ -34,10 +34,10 @@ Credit card fraud detection is a **binary classification problem**:
 │   └── model.ipynb        # Complete pipeline (EDA → training → evaluation)
 │
 ├── data/                  # Dataset (not included in repo)
-│   └── README.md
 │
 ├── README.md
 └── .gitignore
+└── requirements.txt
 ```
 
 ---
